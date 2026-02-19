@@ -4,7 +4,7 @@ description: Guide someone toward making a trans-rational leap when reason has r
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4371
+  version: 1.0.4372
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - leap-invitation
